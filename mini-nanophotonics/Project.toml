@@ -1,0 +1,4 @@
+name = "mini-nanophotonics"
+uuid = "fd10dc10-7e90-a998-fa30-9be9b6a7f5b9"
+authors = ["nano-everything"]
+version = "0.1.0"

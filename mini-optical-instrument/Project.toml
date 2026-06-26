@@ -1,0 +1,4 @@
+name = "mini-optical-instrument"
+uuid = "d326c58e-2be5-ce9d-54a8-77f9f9678f59"
+authors = ["nano-everything"]
+version = "0.1.0"
